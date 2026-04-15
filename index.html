@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sommelier & Co. — The Art of Wine</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Josefin+Sans:wght@100;300;400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- GRAIN OVERLAY -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <div class="logo">
+        <span class="logo-symbol">✦</span>
+        Sommelier <em>&amp; Co.</em>
+      </div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#wines">Selection</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact" class="btn-nav">Book Now</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="bubbles" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <div class="hero-content">
+      <p class="hero-sub reveal-up" data-delay="0">Experience · Passion · Terroir</p>
+      <h1 class="reveal-up" data-delay="1">
+        Wine is poetry<br /><em>bottled</em>
+      </h1>
+      <div class="hero-rule reveal-up" data-delay="2" aria-hidden="true">
+        <span></span><span class="rule-diamond">◆</span><span></span>
+      </div>
+      <p class="hero-desc reveal-up" data-delay="3">Discover the world of wine guided by certified sommeliers with over 15 years of experience at the world's finest estates.</p>
+      <div class="hero-actions reveal-up" data-delay="4">
+        <a href="#services" class="btn btn-primary">Our Services</a>
+        <a href="#wines" class="btn btn-outline">View Selection</a>
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">
+      <span>Discover</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about section">
+    <div class="section-deco" aria-hidden="true">01</div>
+    <div class="container about-grid">
+      <div class="about-image animate-reveal">
+        <div class="img-frame">
+          <div class="img-placeholder about-img-bg"></div>
+        </div>
+        <div class="badge-years">
+          <span class="badge-num">15+</span>
+          <span class="badge-text">Years of experience</span>
+        </div>
+        <div class="deco-line-v" aria-hidden="true"></div>
+      </div>
+      <div class="about-text animate-reveal">
+        <p class="label">Who we are</p>
+        <h2>Excellence<br/>in every glass</h2>
+        <div class="text-rule"><span></span></div>
+        <p>We are a team of passionate sommeliers dedicated to elevating your wine experience. From personalised pairings to private tastings, we bring the knowledge of wine directly to your table.</p>
+        <p>We work with boutique wineries from Rioja, Priorat, Mendoza, Napa Valley and Burgundy to bring you the finest expressions of terroir from around the world.</p>
+        <div class="stats-row">
+          <div class="stat">
+            <div class="stat-num-wrap">
+              <span class="stat-num" data-target="800">0</span><span class="stat-suffix">+</span>
+            </div>
+            <span class="stat-label">Curated labels</span>
+          </div>
+          <div class="stat">
+            <div class="stat-num-wrap">
+              <span class="stat-num" data-target="3200">0</span>
+            </div>
+            <span class="stat-label">Satisfied clients</span>
+          </div>
+          <div class="stat">
+            <div class="stat-num-wrap">
+              <span class="stat-num" data-target="45">0</span>
+            </div>
+            <span class="stat-label">Partner wineries</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services section section-dark">
+    <div class="section-deco section-deco-light" aria-hidden="true">02</div>
+    <div class="container">
+      <div class="section-header animate-reveal">
+        <p class="label label-light">What we offer</p>
+        <h2>Our Services</h2>
+        <div class="header-rule" aria-hidden="true"><span></span><span class="rule-diamond">◆</span><span></span></div>
+      </div>
+      <div class="services-grid">
+        <div class="card animate-reveal" data-delay="0">
+          <div class="card-number">I</div>
+          <div class="card-icon">🍷</div>
+          <h3>Private Tastings</h3>
+          <p>Exclusive sessions at your home or venue. Learn to distinguish varietals, regions and vintages with expert guidance.</p>
+          <div class="card-line"></div>
+        </div>
+        <div class="card animate-reveal" data-delay="1">
+          <div class="card-number">II</div>
+          <div class="card-icon">🥂</div>
+          <h3>Custom Pairings</h3>
+          <p>We craft the perfect wine list for your menu, corporate events or special celebrations.</p>
+          <div class="card-line"></div>
+        </div>
+        <div class="card animate-reveal" data-delay="2">
+          <div class="card-number">III</div>
+          <div class="card-icon">📚</div>
+          <h3>Courses &amp; Workshops</h3>
+          <p>From beginner to advanced level. Small groups for a deep and personalised learning experience.</p>
+          <div class="card-line"></div>
+        </div>
+        <div class="card animate-reveal" data-delay="3">
+          <div class="card-number">IV</div>
+          <div class="card-icon">🏪</div>
+          <h3>Restaurant Consulting</h3>
+          <p>We optimise your wine list, train your team and maximise the profitability of your cellar.</p>
+          <div class="card-line"></div>
+        </div>
+        <div class="card animate-reveal" data-delay="4">
+          <div class="card-number">V</div>
+          <div class="card-icon">✈️</div>
+          <h3>Wine Tours</h3>
+          <p>Journeys to the world's finest wine regions with access to exclusive estates not open to the public.</p>
+          <div class="card-line"></div>
+        </div>
+        <div class="card animate-reveal" data-delay="5">
+          <div class="card-number">VI</div>
+          <div class="card-icon">🎁</div>
+          <h3>Gift Selection</h3>
+          <p>Curated wine baskets and selections for every occasion. Premium packaging with a personalised note.</p>
+          <div class="card-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WINES -->
+  <section id="wines" class="wines section">
+    <div class="section-deco" aria-hidden="true">03</div>
+    <div class="container">
+      <div class="section-header animate-reveal">
+        <p class="label">Our selection</p>
+        <h2>Featured Wines</h2>
+        <div class="header-rule" aria-hidden="true"><span></span><span class="rule-diamond">◆</span><span></span></div>
+      </div>
+      <div class="wines-grid">
+        <div class="wine-card animate-reveal" data-delay="0">
+          <div class="wine-img wine-img-1">
+            <div class="wine-overlay">
+              <span class="wine-score">96 pts</span>
+            </div>
+          </div>
+          <div class="wine-info">
+            <span class="wine-region">Rioja · Spain</span>
+            <h3>Gran Reserva 2016</h3>
+            <p>Tempranillo from century-old vines. Notes of black cherry, tobacco and spice. Aged 30 months in French oak.</p>
+            <div class="wine-footer">
+              <a href="#contact" class="btn btn-sm">Enquire</a>
+            </div>
+          </div>
+        </div>
+        <div class="wine-card animate-reveal" data-delay="1">
+          <div class="wine-img wine-img-2">
+            <div class="wine-overlay">
+              <span class="wine-score">94 pts</span>
+            </div>
+          </div>
+          <div class="wine-info">
+            <span class="wine-region">Burgundy · France</span>
+            <h3>Pinot Noir Premier Cru</h3>
+            <p>Elegant and mineral. Delicate red fruits, damp earth and violet blossom. Aged 18 months in new oak barrels.</p>
+            <div class="wine-footer">
+              <a href="#contact" class="btn btn-sm">Enquire</a>
+            </div>
+          </div>
+        </div>
+        <div class="wine-card animate-reveal" data-delay="2">
+          <div class="wine-img wine-img-3">
+            <div class="wine-overlay">
+              <span class="wine-score">95 pts</span>
+            </div>
+          </div>
+          <div class="wine-info">
+            <span class="wine-region">Mendoza · Argentina</span>
+            <h3>Malbec Single Vineyard</h3>
+            <p>Bold and expressive. Ripe plum, dark chocolate and black pepper. A pure expression of high-altitude terroir.</p>
+            <div class="wine-footer">
+              <a href="#contact" class="btn btn-sm">Enquire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" class="team section section-dark">
+    <div class="section-deco section-deco-light" aria-hidden="true">04</div>
+    <div class="container">
+      <div class="section-header animate-reveal">
+        <p class="label label-light">The people behind the wine</p>
+        <h2>Our Team</h2>
+        <div class="header-rule" aria-hidden="true"><span></span><span class="rule-diamond">◆</span><span></span></div>
+      </div>
+      <div class="team-grid">
+        <div class="team-card animate-reveal" data-delay="0">
+          <div class="team-photo team-photo-1"></div>
+          <div class="team-info">
+            <h3>Elena Vázquez</h3>
+            <p class="team-role">Head Sommelier · WSET Level 4</p>
+            <p class="team-bio">Trained at the École du Vin de Bordeaux. Specialist in Rhône Valley and Italian wines.</p>
+          </div>
+        </div>
+        <div class="team-card animate-reveal" data-delay="1">
+          <div class="team-photo team-photo-2"></div>
+          <div class="team-info">
+            <h3>Marcos Delgado</h3>
+            <p class="team-role">Wine Educator · Court of Master Sommeliers</p>
+            <p class="team-bio">Over 12 years guiding wine enthusiasts. A passion for natural and biodynamic wines.</p>
+          </div>
+        </div>
+        <div class="team-card animate-reveal" data-delay="2">
+          <div class="team-photo team-photo-3"></div>
+          <div class="team-info">
+            <h3>Sofía Rentería</h3>
+            <p class="team-role">Wine Buyer · New World Specialist</p>
+            <p class="team-bio">She travels through Latin America and North America selecting hidden gems for our wine list.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section">
+    <div class="section-deco" aria-hidden="true">05</div>
+    <div class="container">
+      <div class="section-header animate-reveal">
+        <p class="label">What our clients say</p>
+        <h2>Testimonials</h2>
+        <div class="header-rule" aria-hidden="true"><span></span><span class="rule-diamond">◆</span><span></span></div>
+      </div>
+      <div class="testimonials-grid">
+        <blockquote class="testimonial animate-reveal" data-delay="0">
+          <div class="quote-mark" aria-hidden="true">"</div>
+          <p>The private tasting they arranged for my anniversary was absolutely magical. Elena made even the least knowledgeable guests enjoy and learn.</p>
+          <footer>— Carmen L., Madrid</footer>
+        </blockquote>
+        <blockquote class="testimonial animate-reveal" data-delay="1">
+          <div class="quote-mark" aria-hidden="true">"</div>
+          <p>Thanks to their consulting, our wine list turnover improved by 40% in three months. An extraordinarily professional team.</p>
+          <footer>— Restaurante Marbella, Marbella</footer>
+        </blockquote>
+        <blockquote class="testimonial animate-reveal" data-delay="2">
+          <div class="quote-mark" aria-hidden="true">"</div>
+          <p>The Burgundy wine tour was a life-changing experience. We accessed estates we could never have visited on our own. Absolutely unmissable.</p>
+          <footer>— Jorge &amp; Ana, Barcelona</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact section section-dark">
+    <div class="section-deco section-deco-light" aria-hidden="true">06</div>
+    <div class="container contact-grid">
+      <div class="contact-info animate-reveal">
+        <p class="label label-light">Let's talk</p>
+        <h2>Reserve your<br/>experience</h2>
+        <div class="text-rule text-rule-light"><span></span></div>
+        <p>We are ready to design a unique wine experience for you. Tell us what you have in mind.</p>
+        <ul class="contact-details">
+          <li><span class="detail-icon" aria-hidden="true">◆</span> Calle Serrano 42, Madrid, Spain</li>
+          <li><span class="detail-icon" aria-hidden="true">◆</span> +34 910 123 456</li>
+          <li><span class="detail-icon" aria-hidden="true">◆</span> hello@sommelier-co.com</li>
+          <li><span class="detail-icon" aria-hidden="true">◆</span> Mon–Sat: 10:00 – 20:00</li>
+        </ul>
+      </div>
+      <form class="contact-form animate-reveal" data-delay="1">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your full name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@email.com" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="service">Service of interest</label>
+          <select id="service">
+            <option value="">Select a service</option>
+            <option>Private Tasting</option>
+            <option>Custom Pairing</option>
+            <option>Course or Workshop</option>
+            <option>Restaurant Consulting</option>
+            <option>Wine Tour</option>
+            <option>Gift Selection</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Tell us more about what you need..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Request</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-deco" aria-hidden="true">
+      <span></span><span class="rule-diamond">✦</span><span></span>
+    </div>
+    <div class="container footer-inner">
+      <div class="logo footer-logo">Sommelier <em>&amp; Co.</em></div>
+      <p class="footer-copy">© 2026 Sommelier &amp; Co. All rights reserved.<br/>Please drink responsibly. For adults only.</p>
+      <nav class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Instagram</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    /* ── Custom Cursor ─────────────────────────────── */
+    const cursor   = document.querySelector('.cursor');
+    const follower = document.querySelector('.cursor-follower');
+
+    if (window.matchMedia('(pointer: fine)').matches) {
+      document.addEventListener('mousemove', e => {
+        cursor.style.left   = e.clientX + 'px';
+        cursor.style.top    = e.clientY + 'px';
+        setTimeout(() => {
+          follower.style.left = e.clientX + 'px';
+          follower.style.top  = e.clientY + 'px';
+        }, 80);
+      });
+
+      document.querySelectorAll('a, button').forEach(el => {
+        el.addEventListener('mouseenter', () => { cursor.classList.add('cursor-hover'); follower.classList.add('cursor-hover'); });
+        el.addEventListener('mouseleave', () => { cursor.classList.remove('cursor-hover'); follower.classList.remove('cursor-hover'); });
+      });
+    }
+
+    /* ── Navbar Scroll ─────────────────────────────── */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    }, { passive: true });
+
+    /* ── Scroll Reveals ────────────────────────────── */
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const delay = (parseFloat(entry.target.dataset.delay) || 0) * 120;
+        setTimeout(() => entry.target.classList.add('revealed'), delay);
+        revealObserver.unobserve(entry.target);
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.animate-reveal').forEach(el => revealObserver.observe(el));
+
+    /* ── Hero Reveal on Load ───────────────────────── */
+    window.addEventListener('load', () => {
+      document.querySelectorAll('.reveal-up').forEach(el => {
+        const delay = (parseFloat(el.dataset.delay) || 0) * 190;
+        setTimeout(() => el.classList.add('revealed'), delay + 200);
+      });
+    });
+
+    /* ── Animated Counters ─────────────────────────── */
+    const counterObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el     = entry.target;
+        const target = parseInt(el.dataset.target, 10);
+        const dur    = 1800;
+        const step   = target / (dur / 16);
+        let current  = 0;
+
+        const tick = setInterval(() => {
+          current += step;
+          if (current >= target) { current = target; clearInterval(tick); }
+          el.textContent = Math.floor(current).toLocaleString('en');
+        }, 16);
+
+        counterObserver.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll('.stat-num[data-target]').forEach(el => counterObserver.observe(el));
+
+    /* ── Mobile Nav Toggle ─────────────────────────── */
+    const toggle   = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      toggle.classList.toggle('active', open);
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
+
+    navLinks.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        toggle.classList.remove('active');
+        toggle.setAttribute('aria-label', 'Open menu');
+      });
+    });
+  </script>
+</body>
+</html>
